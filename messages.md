@@ -1,6 +1,6 @@
 # Messages de vente — Manuel CHCL
 
-Tout est prêt à copier-coller. Remplace `[LIEN]` par l'adresse de la page une fois déployée,
+Tout est prêt à copier-coller. Remplace `https://ecf-worspace.github.io/manuel-chcl/` par l'adresse de la page une fois déployée,
 et `4453 9500` par ton numéro WhatsApp au format international (ex. 509XXXXXXXX).
 
 ---
@@ -27,7 +27,7 @@ et `4453 9500` par ton numéro WhatsApp au format international (ex. 509XXXXXXXX
 > 💰 Manuel seul : 750 HTG — Pack complet : 1 500 HTG
 > 📲 Paiement MonCash, livraison immédiate en PDF.
 >
-> 👉 [LIEN]
+> 👉 https://ecf-worspace.github.io/manuel-chcl/
 > Ou écris-moi directement sur WhatsApp : 4453 9500
 
 ---
@@ -42,7 +42,7 @@ et `4453 9500` par ton numéro WhatsApp au format international (ex. 509XXXXXXXX
 > 750 HTG (manuel) · 1 500 HTG (pack + 3 cahiers d'exercices).
 > MonCash · PDF livré tout de suite.
 >
-> 👉 [LIEN] — ou WhatsApp 4453 9500
+> 👉 https://ecf-worspace.github.io/manuel-chcl/ — ou WhatsApp 4453 9500
 
 ---
 
@@ -56,7 +56,7 @@ et `4453 9500` par ton numéro WhatsApp au format international (ex. 509XXXXXXXX
 > 750 HTG (manyèl la) · 1 500 HTG (pak konplè + 3 kaye egzèsis).
 > Peman MonCash. PDF la voye touswit.
 >
-> 👉 [LIEN] — oswa WhatsApp 4453 9500
+> 👉 https://ecf-worspace.github.io/manuel-chcl/ — oswa WhatsApp 4453 9500
 
 ---
 
